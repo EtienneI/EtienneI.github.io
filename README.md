@@ -54,3 +54,13 @@ This project investigates how geographic location is associated with earthquake 
 - Earthquake magnitude and depth exhibited a modest positive correlation of approximately 0.34, suggesting that deeper earthquakes are not necessarily stronger.
 
 **GitHub Repository:** <https://github.com/EtienneI/IntroDS_F26_Projects>
+
+
+
+### Contact
+
+I am interested in research, internship opportunities, and collaborative projects involving data science, artificial intelligence, sports, and machine learning.
+
+- Email: etienneisidore@outlook.com
+- GitHub: <https://github.com/EtienneI>
+- LinkedIn: <https://www.linkedin.com/in/etienne-isidore-42ba7736a>
