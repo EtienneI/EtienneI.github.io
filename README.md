@@ -57,7 +57,7 @@ This project investigates how geographic location is associated with earthquake 
 
 
 
-### Contact
+## Contact
 
 I am interested in research, internship opportunities, and collaborative projects involving data science, artificial intelligence, sports, and machine learning.
 
