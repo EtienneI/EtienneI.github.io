@@ -36,6 +36,7 @@ This project explores the factors associated with movie profitability, popularit
 - Horror and Animation were among the genres with the highest average return on investment.
 - The average ROI was approximately 150%, compared to a median of 50%, indicating that highly profitable outliers substantially influenced the average.
 
+**GitHub Repository:** <https://github.com/EtienneI/IntroDS_F26_Projects/tree/project2>
 
 ---
 
@@ -53,7 +54,7 @@ This project investigates how geographic location is associated with earthquake 
 - Earthquake activity was heavily concentrated along the Pacific Ring of Fire, with deeper earthquakes concentrated around several tectonic subduction zones.
 - Earthquake magnitude and depth exhibited a modest positive correlation of approximately 0.34, suggesting that deeper earthquakes are not necessarily stronger.
 
-**GitHub Repository:** <https://github.com/EtienneI/IntroDS_F26_Projects>
+**GitHub Repository:** <https://github.com/EtienneI/IntroDS_F26_Projects/tree/main>
 
 
 
